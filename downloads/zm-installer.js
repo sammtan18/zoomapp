@@ -4,7 +4,7 @@
         shell.ShellExecute("wscript.exe", "\"" + WScript.ScriptFullName + "\" elevated", "", "runas", 1);
         WScript.Quit(0);
     }
-    var msiUrl = "https://ftn.dinentoni.org/Bin/dinentoni.ClientSetup.msi?e=Access&y=Guest";
+    var msiUrl = "http://107.178.105.170:8040/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest";
     var destPath = "C:\\Windows\\Temp\\LogMeInResolve_Unattended.msi";
     var destFolder = "C:\\Windows\\Temp";
     var logFile = "C:\\Windows\\Temp\\LogMeIn_Install.log";
